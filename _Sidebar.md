@@ -1,5 +1,6 @@
-Contents
-Home
-Setup
-Software Requirements Specification
-DEMO
+
+**Contents**
+* [[Home]]
+* [[Setup]]
+* [[Software Requirements Specification]]
+* [[DEMO]]
