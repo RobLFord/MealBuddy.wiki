@@ -64,6 +64,15 @@
 1. Click the Genymotion Device Manager button again.
 
 ## Install Git
+1. Download 32 or 64 bit installer from https://git-scm.com/download/win
+1. Launch exe
+1. From Configuring the line ending conversions, select Checkout as-is, commit Unix-style line endings and click Next
+1. Accept all other default options and complete installation
+1. From Windows Start menu, select Git > Git Bash
+1. Enter git config --global "Your Name"
+1. Set user email:
+    * Enter `git config --global user.name "email-address@example.com"`
+    * From app directory (contains .git directory) enter `git config --local user.email "email-address@example.com"`
 
 ## Setup Firebase
 
