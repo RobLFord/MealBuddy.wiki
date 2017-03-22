@@ -38,6 +38,12 @@
 
 ***
 
+## Revision History
+| Name | Date | Reason for Changes  |
+| - | - | - |
+| Team 3 | 2-6-17 | Draft |
+| Team 3 | 3-21-17 | Final Draft |
+
 ## Introduction
 ### Purpose
 
