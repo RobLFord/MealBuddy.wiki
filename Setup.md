@@ -6,7 +6,7 @@
 * [Starting Genymotion](#StartingGenymotion)
 * [Install Genymotion Plugin for Android Studio](#InstallGenymotionPluginforAndroidStudio)
 * [Install Git](#InstallGit)
-* [Setup Firebase](#SetupFirebase)
+* [SetupFirebase](#SetupFirebase)
 * [Create Project in Android Studio](#CreateProjectinAndroidStudio)
 
 ## Setup Android Studio SDK
