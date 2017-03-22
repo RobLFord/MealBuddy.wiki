@@ -75,5 +75,27 @@
     * From app directory (contains .git directory) enter `git config --local user.email "email-address@example.com"`
 
 ## Setup Firebase
+### Add Google Play services SDK to Android Studio
+1. Select Tools > Android > SDK Manager
+1. From the SDK Tools tab, select Google Play services.
+1. If there is an update available for Google Repository (denoted by a minus in the box), select it.
+1. Click OK
+1. Launch Firebase assistant by selecting Tools > Firebase
+
+### Install Google play in Genymotion
+1. [[https://gist.github.com/wbroek/9321145]]
+1. Drag the Genymotion-ARM-Translation_v1.1.zip file to the emulator
+1. Select OK on the File installation warning dialog
+1. Launch a console and change to Android SDK directory ex. \Users\<username>\AppData\Local\Android\sdk\platform-tools. Can be found from Android SDK Location in Default settings > Appearance & Behavior > System Settings > Android SDK.
+1. Issue `adb reboot` command
+1. Drag the appropriate gapps to the emulator and select OK from the File installation warning dialog.
+1. Issue `adb reboot` command again
+1. If presented with a an error about the Google Play store having a problem, select OK.
+1. From Genymotion, launch the Play Store
+1. Sign into the Play Store
+1. Update Google apps, click the hamburger icon to open the navigation drawer, and select My Apps, then click Update in the Google apps.
+1. Search for Netflix and Google drive to verify installation successful.
+
+For Android M (Marshmallow) devices, see [[https://z3ntu.github.io/2015/12/10/play-services-with-genymotion.html]]
 
 ## Create Project in Android Studio
