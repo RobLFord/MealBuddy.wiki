@@ -79,6 +79,8 @@ MealBuddy application should be able to:
 * Show a recipe for each meal in the meal plan
 * Allow user to share their meal plan with another user
 
+### System Architecture
+
 ### UML Diagrams
 
 ### Operating Environment
