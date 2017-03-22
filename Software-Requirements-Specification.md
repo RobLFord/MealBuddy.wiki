@@ -240,13 +240,36 @@ SER-8.6: The app shall protect user’s password and any sensitive information b
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/DatabaseDiagram.png">
 
 ## Appendix B: User Interface Design
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/1.Login%20Screen.png" width="405" height="666">
+
+**Figure 1: Login Screen**
+
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/2.My%20Planner.png" width="405" height="666">
+
+**Figure 2: Meal Plans**
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/3.My%20Planner.png" width="405" height="666">
+
+**Figure 3: Meal Planner**
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/4.My%20Meals.png" width="405" height="666">
+
+**Figure 4: Display Users Meals**
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/5.%20Browse.png" width="405" height="666">
+
+
+**Figure 5: Browse Meals**
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/6.Shopping%20Lists.png" width="405" height="666">
+
+**Figure 6: List of Plans to Covert into Shopping List**
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/7.Shopping%20Lists.png" width="405" height="666">
+
+**Figure 7: Shopping List**
 
 
 ## Appendix C: Glossary
