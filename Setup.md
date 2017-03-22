@@ -19,6 +19,6 @@
 
 ## Install Git
 
-### Setup Firebase
+## SetupFirebase
 
 ## Create Project in Android Studio
