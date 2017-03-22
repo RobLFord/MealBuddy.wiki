@@ -2,7 +2,7 @@
 Welcome to the MealBuddy wiki!
 ***
 
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/Home/mealbuddy_image.png" width="400" height="400" />
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/Home/mealbuddy_image.png" width="250" height="200" />
 
 # Introduction
 MealBuddy is an Android application that was created as a project for CSE 682 Software Engineering. MealBuddy is intended to be an application that can convert a meal plan into a shopping list.
