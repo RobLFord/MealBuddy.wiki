@@ -46,6 +46,21 @@
 
 ## Introduction
 ### Purpose
+The purpose of this software requirements specification document is to support the development of MealBuddy Android application. The requirements will cover the full scope of the system and shall support features beyond the first release of application.
+
+### Document Conventions
+Requirements are described in this document with “shall” or “should” to depict the priority and importance for the requirement to be implemented in the application. Shall is used for requirements that must be implemented and should is used to indicate a goal. All requirements are written using a natural language.
+
+### Intended Audience and Reading Suggestions
+This document is intended for members of Team 3. It is suggested that this document be read beginning the overview sections and proceed through the sections that are most important to reader. 
+
+### Product Scope
+The MealBuddy application is meant to analyze meal plans in a 1-2 week period and produce a shopping list needed to make all of the meals. The goal is to make people’s life easier who like to create meals plans and want a quick way to start shopping. MealBuddy’s primary focus is to ensure people get the exact shopping list they need. 
+
+### References
+IEEE std 830-1998 Recommended Practice for Software Requirements Specifications.
+
+
 
 
 
