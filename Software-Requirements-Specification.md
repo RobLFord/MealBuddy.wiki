@@ -80,8 +80,10 @@ MealBuddy application should be able to:
 * Allow user to share their meal plan with another user
 
 ### System Architecture
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/Layer%20Architecture%20MealBuddy.png">
 
 ### UML Diagrams
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/MealBuddy%20UML%20Diagrams.png">
 
 ### Operating Environment
 The MealBuddy application will run on Android version Marshmallow 6.0.1 and earlier. The application will be developed using Android Studio version 2.2.3.
@@ -235,6 +237,7 @@ SAR-5.6: The app shall warn user about meals that may contains ingredients that 
 SER-8.6: The app shall protect user’s password and any sensitive information by encrypting data before storing it database.
 
 ## Appendix A: Database Design
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/DatabaseDiagram.png">
 
 ## Appendix B: User Interface Design
 
