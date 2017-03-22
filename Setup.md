@@ -1,12 +1,24 @@
 # Setup
 
 ## Contents
-* [[Setup Android Studio SDK]]
-* [[Install Oracle VirtualBox and Genymotion]]
-* [[Starting Genymotion]]
-* [[Install Genymotion Plugin for Android Studio]]
-* [[Install Git]]
-* [[Setup Firebase]]
-* [[Create Project in Android Studio]]
+* [Setup Android Studio SDK](#SetupAndroidStudioSDK)
+* [Install Oracle VirtualBox and Genymotion](#InstallOracleVirtualBoxandGenymotion)
+* [Starting Genymotion](#StartingGenymotion)
+* [Install Genymotion Plugin for Android Studio](#InstallGenymotionPluginforAndroidStudio)
+* [Install Git](#InstallGit)
+* [Setup Firebase](#SetupFirebase)
+* [Create Project in Android Studio](#CreateProjectinAndroidStudio)
 
 ## Setup Android Studio SDK
+
+## Install Oracle VirtualBox and Genymotion
+
+## Starting Genymotion
+
+## Install Genymotion Plugin for Android Studio
+
+## Install Git
+
+## Setup Firebase
+
+## Create Project in Android Studio
