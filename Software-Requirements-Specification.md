@@ -240,13 +240,13 @@ SER-8.6: The app shall protect user’s password and any sensitive information b
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/DatabaseDiagram.png">
 
 ## Appendix B: User Interface Design
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/1.Login%20Screen.png">
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/2.My%20Planner.png">
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/3.My%20Planner.png">
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/4.My%20Meals.png">
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/5.%20Browse.png">
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/6.Shopping%20Lists.png">
-<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/7.Shopping%20Lists.png">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/1.Login%20Screen.png" width="405" height="666">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/2.My%20Planner.png" width="405" height="666">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/3.My%20Planner.png" width="405" height="666">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/4.My%20Meals.png" width="405" height="666">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/5.%20Browse.png" width="405" height="666">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/6.Shopping%20Lists.png" width="405" height="666">
+<img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/7.Shopping%20Lists.png" width="405" height="666">
 
 
 ## Appendix C: Glossary
