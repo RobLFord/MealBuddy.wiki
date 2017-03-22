@@ -101,6 +101,25 @@
 For Android M (Marshmallow) devices, see [[https://z3ntu.github.io/2015/12/10/play-services-with-genymotion.html]]
 
 ## Create Project in Android Studio
+Note: this section assumes that Git is installed as described above
+1. Clone the Git project using either the Git GUI or Git bash
+    * Git GUI:
+        1. Launch a Git GUI
+        1. Select Clone Existing Repository
+        1. Enter https://github.com/rford1223/MealBuddy in Source Location.
+        1. Enter the directory where the repository will be stored locally.
+        1. Click the Clone button.
+    * Git bash:
+        1. Launch a Git bash session
+        1. Change directory to the parent directory where the repository will be stored locally.
+        1. Clone the repository into a new directory <local_dir> with the following command:
+            * `git clone https://github.com/rford1223/MealBuddy <local_dir>`
+1. Launch Android Studio
+    * If an existing project opens, select File > Close Project
+    * Should see a screen similar to following:
+    <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/Setup/android_studio_screen.png">
+1. Select Open an existing Android Studio project.
+1. Navigate to the local clone of the repository, and select the MealBuddy directory beneath there and click the OK button.
 
 ## Register local git repository with project
 1. Select File > Settings > Version Control
