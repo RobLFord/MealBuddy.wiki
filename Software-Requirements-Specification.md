@@ -14,7 +14,7 @@
     1. Intended Audience and Reading Suggestions
     1. Product Scope
     1. References
-1. **Overall Description**
+1. Overall Description
     1. Product Perspective
     1. Product Functions
     1. System Architecture
@@ -23,18 +23,22 @@
     1. Design and Implementation Constraints
     1. User Documentation
     1. Assumptions and Dependencies
-1. **User Requirements**
-1. **System Requirements**
+1. User Requirements
+1. System Requirements
     1. User Interfaces
     1. Hardware Interfaces
     1. Back-End Interfaces
     1. Communications Interfaces
-1. **Nonfunctional Requirements**
+1. Nonfunctional Requirements
     1. Performance Requirements
     1. Safety Requirements
     1. Security Requirements
 
-**Appendix A: Glossary**
+**Appendix A: Database Design**
+
+**Appendix B: User Interface Design**
+
+**Appendix C: Glossary**
 
 ***
 
@@ -88,11 +92,11 @@ MealBuddy application will use APIs such as, Facebook and/or Google to log in to
 ### User Documentation
 There will be no documentation provided with this application, other then SRS.
 
-###Assumptions and Dependencies
+### Assumptions and Dependencies
 The application will be dependent on APIs used and version of Android developed for.
 
 ## User Requirements
-**UR-1:** The app shall be able to keep track of weekly meals and know what ingredients and quantities are needed to produce a        shopping list.
+UR-1: The app shall be able to keep track of weekly meals and know what ingredients and quantities are needed to produce a shopping list.
 
 UR-2: The app will have a database of meals that shall include a name for the meal, serving size and ingredients along  with quantity. The database should include preparation directions.
 
@@ -121,8 +125,11 @@ UR-13: The app shall be able to exchange data between interfaces.
 ## System Requirements
 ### User Interfaces
 UI-1.1: The app shall allow the user to input/select 0-3 meals per day.
+
 UI-1.2: The app shall allow the user to input/select meals for a 7 or 14 day period.
+
 UI-1.3: The app shall allow the user to be able to create no more than 3 shopping list plans.
+
 UI-3.1: The app shall allow the user to click on a star icon next to any meal to indicate it is a favorite meal.
 
 UI-3.2: The app shall provide an option to search all meals when user is adding a meal to their meal plan
@@ -140,19 +147,27 @@ UI-4.3: After the user enters serving size, the app shall prompt the user to sel
 UI-4.4: If user cannot find a meal from list, the app shall allow user to select “Add Meal to list” option.
 
 UI-4.5: The app shall allow user to be able to remove meals from meal plan. 
+
 UI-4.6: The app shall allow the user to be able to copy an existing meal plan.
+
 UI-5.1: The app shall present a searchable list of ingredients that have been previously entered for meals. The backing store will maintain a list of ingredients used in all the previously entered meals.
 
 UI-5.2: The app shall present a suggested ingredient list based on values entered by the user.
+
 UI-6.1: The app shall display a shopping list of all ingredients and quantities for the period of the meal plan.
 
 UI-6.2: The app shall user to be able to indicate if they have any of the ingredients listed.
+
 UI-7.1: The app shall display all days of the week for a 1 or 2 week period.
+
 UI-7.2: The app shall prompt the user to select 1 or 2 weeks for the range of their meal plan.
+
 UI-7.3: The app should allow the user to click on a certain meal within a day and the app shall display an option for the user to “View Ingredients” or “View Recipe”.
 
 UI-7.4: The app shall allow the user to be able to modify the ingredients lists.
+
 UI-7.5: The app should allow the user to be able to modify the recipe.
+
 UI-8.1: Meals and meal plans that are created by a given user shall be available when that user is logged in to the app on any device.
 
 UI-9.1: The app shall allow the user to shall be able to enter other user’s unique ID to indicate who meal plan can be shared with.
@@ -170,9 +185,9 @@ BE-1.4: The app shall use serving size to calculate the amount ingredients of ne
 BE-1.5: The app shall consolidate all the ingredients for each meal into a summary of shopping list for a plan.
 
 BE-2.1: The app shall store the following information about meals that have been entered:
-•	The name of the meal
-•	The serving size of the meal
-•	The ingredients of the meal
+    * The name of the meal
+    * The serving size of the meal
+    * The ingredients of the meal
 
 BE-2.2: The app shall store meals with a designated category such as “pasta” in such a way that can be searched by user entered keywords.
 
@@ -224,8 +239,11 @@ SER-8.6: The app shall protect user’s password and any sensitive information b
 ## Appendix B: User Interface Design
 
 ## Appendix C: Glossary
-**Unique ID** – Can refer to user’s email, username or etc.
+
 **App** – Means application.
+
+**Unique ID** – Can refer to user’s email, username or etc.
+
 
 
 
