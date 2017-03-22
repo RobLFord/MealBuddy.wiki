@@ -38,8 +38,8 @@
 
 ***
 
-## 1. Introduction
-### i. Purpose
+## Introduction
+### Purpose
 
 
 
