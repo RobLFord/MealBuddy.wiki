@@ -45,8 +45,23 @@
 1. From the Completing the Genymotion Setup Wizard screen, select Finish
 
 ## Starting Genymotion
+1. From the Usage notice dialog, click Accept
+1. From the Add a first virtual device screen, click Yes.
+1. From the Select a new virtual device screen, click Sign in
+1. Sign in
+1. Select an appropriate device (Samung Galaxy S6 - 6.0.0 - API 23 - 1440x2560)
+1. From the Virtual device name, click Next to accept the default name.
+1. Wait for the device files to download, and then click Finish
 
 ## Install Genymotion Plugin for Android Studio
+1. Go to File > Settings (in Android Studio)
+1. Select Plugins and click Browse repositories.
+1. Right-click on Genymotion and select Download and install.
+1. From the Download and Install dialog, click Yes.
+1. Restart Android Studio
+1. <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/Setup/genymotionDeviceButton.png"> Click the Genymotion Device Manager button .
+1. Browse to the Genymotion install directory and click OK.
+1. Click the Genymotion Device Manager button again.
 
 ## Install Git
 
