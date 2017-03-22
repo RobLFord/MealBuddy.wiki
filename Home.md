@@ -10,7 +10,7 @@ MealBuddy is an Android application that was created as a project for CSE 682 So
 ## Contents
 1. [[Setup]]
 1. [[Software Requirements Specification]]
+1. [Source Code](https://github.com/rford1223/MealBuddy/tree/master/app/src/main/java/com/example/mealbuddy)
 1. [[DEMO]]
-
 
 
