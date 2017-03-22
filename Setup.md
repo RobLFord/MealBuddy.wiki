@@ -8,6 +8,8 @@
 1. [Install Git](#install-git)
 1. [Setup Firebase](#setup-firebase)
 1. [Create Project in Android Studio](#create-project-in-android-studio)
+1. [Register local git repository with project](#register-local-git-repository-with-project)
+1. [Problems and Gotchas](#problems-and-gotchas)
 
 ## Setup Android Studio SDK
 1. Go to [[https://developer.android.com/studio/index.html]]
@@ -99,3 +101,16 @@
 For Android M (Marshmallow) devices, see [[https://z3ntu.github.io/2015/12/10/play-services-with-genymotion.html]]
 
 ## Create Project in Android Studio
+
+## Register local git repository with project
+1. Select File > Settings > Version Control
+2. Select the project root directory in the Unregistered roots and click the green plus button.
+3. Click OK to close the Settings dialog.
+
+## Problems and Gotchas
+### INSTALL_FAILED_VERIFICATION_FAILURE
+When installing the debug APK to a Genymotion device, Android Studio issues a INSTALL_FAILED_VERIFICATION_FAILURE error. 
+
+1. Launch the Genymotion device
+1. Run the adb shell command, usually found in \Users\<username>\AppData\Local\Android\sdk\platform-tools
+1. From the adb shell enter, `settings put global verifier_verify_adb_installs 0`
