@@ -126,11 +126,11 @@ UR-13: The app shall be able to exchange data between interfaces.
 
 ## System Requirements
 ### User Interfaces
-UI-1.1: The app shall allow the user to input/select 0-3 meals per day.
+UI-1.1: The app shall allow the user to input/select meals for each day.
 
 UI-1.2: The app shall allow the user to input/select meals for a 7 or 14 day period.
 
-UI-1.3: The app shall allow the user to be able to create no more than 3 shopping list plans.
+UI-1.3: The app shall allow the user to be able to create shopping list plans.
 
 UI-3.1: The app shall allow the user to click on a star icon next to any meal to indicate it is a favorite meal.
 
