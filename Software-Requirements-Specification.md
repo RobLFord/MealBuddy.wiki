@@ -83,7 +83,25 @@ MealBuddy application should be able to:
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/Layer%20Architecture%20MealBuddy.png">
 
 ### UML Diagrams
+**Use case diagram**
+
 <img src="https://github.com/rford1223/Files/blob/master/Images/MealBuddy/SRS/MealBuddy%20UML%20Diagrams.png">
+
+**User Class diagram**
+
+<img src="https://github.com/RobLFord/Files/blob/master/Images/MealBuddy/SRS/User_class.png">
+
+**Plan Class diagram**
+
+<img src="https://github.com/RobLFord/Files/blob/master/Images/MealBuddy/SRS/Plan_class.png">
+
+**DayPlan Class diagram**
+
+<img src="https://github.com/RobLFord/Files/blob/master/Images/MealBuddy/SRS/DayPlan_class.png">
+
+**Recipe Class diagram**
+
+<img src="https://github.com/RobLFord/Files/blob/master/Images/MealBuddy/SRS/Recipe_class.png">
 
 ### Operating Environment
 The MealBuddy application will run on Android version Marshmallow 6.0.1 and earlier. The application will be developed using Android Studio version 2.2.3.
